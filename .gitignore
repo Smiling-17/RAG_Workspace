@@ -1,0 +1,52 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Runtime corpus and generated artifacts
+documents/*
+!documents/README.md
+faiss_index/*
+!faiss_index/.gitkeep
+memory/*
+!memory/.gitkeep
+web_app/data/*
+!web_app/data/.gitkeep
+
+# Streamlit local secrets
+.streamlit/secrets.toml

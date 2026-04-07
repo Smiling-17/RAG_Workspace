@@ -1,0 +1,8 @@
+* text=auto
+
+*.png binary
+*.gif binary
+*.mp4 binary
+*.pdf binary
+*.faiss binary
+*.pkl binary
